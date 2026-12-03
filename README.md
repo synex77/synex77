@@ -70,6 +70,8 @@ ai-agents/   local-llm-tooling/   3d-rendering/   crypto/   german/   gym/
 
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/synex77/synex77/output/snake-dark.svg" width="100%"/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2a6d,50:5b0eeb,100:0d0221&height=120&section=footer&text=end%20of%20transmission&fontSize=18&fontColor=ffffff&fontAlignY=72" width="100%"/>
 
 </div>
